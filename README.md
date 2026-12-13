@@ -1,6 +1,8 @@
 <!-- 🌟 HEADER -->
 <div align="center">
-
+<p align="center">
+  <img src="./banner.png" width="100%" alt="GitHub Banner">
+</p>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:6A5ACD&height=220&section=header&text=Hey%20There!%20I'm%20Shreenidhi%20%F0%9F%91%8B&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Electrical%20%26%20Electronics%20Engineering%20Student&descAlignY=55&descSize=16" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=9B8CFF&center=true&vCenter=true&width=650&lines=EEE+Student+%E2%9A%A1;Beginner+in+the+World+of+Technology;Exploring+AI+%7C+IoT+%7C+Embedded+Systems;Learning%2C+Building+%26+Growing+Every+Day!" />
