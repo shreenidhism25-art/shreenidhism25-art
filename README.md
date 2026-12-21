@@ -40,14 +40,17 @@
 <h2 align="left">💻 Technical Skills & Tools</h2>
 
 <h3>👩🏻‍💻 Programming Languages</h3>
+
 <p>
-  <img src="https://skillicons.dev/icons?i=c,python" />
+  <img src="https://skillicons.dev/icons?i=c,python,java" />
 </p>
 
-<h3>⚡ Engineering & Simulation Tools</h3>
+<h3>⚡ Engineering & Design Tools</h3>
+
 <p>
   <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" />
-  <img src="https://img.shields.io/badge/Proteus-1C79B3?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Proteus-1C79B3?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AutoCAD-E51937?style=for-the-badge&logo=autodesk&logoColor=white" />
 </p>
 
 <h3>🌐 Web Technologies</h3>
