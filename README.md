@@ -18,9 +18,18 @@
 **"Curious to learn. Passionate to explore. Determined to grow."**
 ---
 
-\<h2>⚡ Engineering Interests\</h2>
+---
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Electrical%20Engineering-FFB703?style=for-the-badge&logo=](https://img.shields.io/badge/Electrical%20Engineering-FFB703?style=for-the-badge\&logo=) lightning&logoColor=black" />   \<img src="[https://img.shields.io/badge/Artificial%20Intelligence-8338EC?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Artificial%20Intelligence-8338EC?style=for-the-badge\&logo=openai\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Machine%20Learning-3A86FF?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Machine%20Learning-3A86FF?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Embedded%20Systems-06D6A0?style=for-the-badge&logo=arduino&logoColor=black](https://img.shields.io/badge/Embedded%20Systems-06D6A0?style=for-the-badge\&logo=arduino\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Internet%20of%20Things-FF006E?style=for-the-badge&logo=internetofthings&logoColor=white](https://img.shields.io/badge/Internet%20of%20Things-FF006E?style=for-the-badge\&logo=internetofthings\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Data%20Science-FB8500?style=for-the-badge&logo=databricks&logoColor=white](https://img.shields.io/badge/Data%20Science-FB8500?style=for-the-badge\&logo=databricks\&logoColor=white)" /> \</p>
+<h2 align="left">⚡ Engineering Interests</h2>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Electrical_Engineering-FFB703?style=for-the-badge&logo=lightning&logoColor=black" />
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-8338EC?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Machine_Learning-3A86FF?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Embedded_Systems-06D6A0?style=for-the-badge&logo=arduino&logoColor=black" />
+  <img src="https://img.shields.io/badge/Internet_of_Things-FF006E?style=for-the-badge&logo=internetofthings&logoColor=white" />
+  <img src="https://img.shields.io/badge/Data_Science-FB8500?style=for-the-badge&logo=databricks&logoColor=white" />
+</div>
 
 - ⚡ Electrical Machines and Power Systems
 - 🤖 Artificial Intelligence and Machine Learning
