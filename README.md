@@ -40,20 +40,19 @@
 
 ---
 
-\<h2>💻 Technical Skills & Tools\</h2>
+---
 
-\<h3>Programming Languages\</h3>
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
-\</p>
+<h2>📚 Currently Learning</h2>
 
-\<h3>Engineering & Simulation Tools\</h3>
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge\&logo=mathworks\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Proteus-1C79B3?style=for-the-badge](https://img.shields.io/badge/Proteus-1C79B3?style=for-the-badge)"/>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-8338EC?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Machine_Learning-3A86FF?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Data_Science-FB8500?style=for-the-badge&logo=databricks&logoColor=white"/>
+</p>
 
-\<h3>Web Technologies\</h3> \<p>   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)"/> \</p>
-
-\<h3>Development Tools\</h3> \<p>   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge\&logo=googlecolab\&logoColor=black)"/> \</p>
+- 🐍 Improving my Python programming skills.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 📊 Understanding Data Science fundamentals.
+- ⚡ Connecting electrical engineering concepts with modern technologies.
+- 💻 Improving my programming and problem-solving abilities.
