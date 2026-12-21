@@ -97,3 +97,11 @@
   <br><br>
   <b>More exciting projects coming soon!</b> ✨
 </p>
+---
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=shreenidhism25-art&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreenidhism25-art&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
