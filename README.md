@@ -78,8 +78,9 @@
   <img src="https://img.shields.io/badge/Data_Science-FB8500?style=for-the-badge&logo=databricks&logoColor=white"/>
 </p>
 
-- 🐍 Improving my Python programming skills.
+- 🐍 Strengthening my Python programming fundamentals.
 - 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 📊 Understanding Data Science fundamentals.
-- ⚡ Connecting electrical engineering concepts with modern technologies.
-- 💻 Improving my programming and problem-solving abilities.
+- 📊 Learning Data Science and data analysis fundamentals.
+- ⚡ Exploring the applications of AI in Electrical Engineering.
+- 💻 Improving my problem-solving and programming skills.
+- 🌱 Learning to build practical projects and develop real-world skills.
