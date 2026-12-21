@@ -16,6 +16,7 @@
 - 🚀 Working towards becoming a skilled engineer.
 
 **"Curious to learn. Passionate to explore. Determined to grow."**
+
 ---
 <h2 align="left">⚡ Engineering Interests</h2>
 
@@ -34,6 +35,7 @@
 - 🌐 Smart Automation and Control Systems
 - 📊 Data Science and Analytics
 - 💡 Innovative Engineering Solutions
+
 ---
 <h2 align="left">💻 Technical Skills & Tools</h2>
 
@@ -58,6 +60,7 @@
   <img src="https://skillicons.dev/icons?i=git,github,vscode" />
   <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" />
 </p>
+
 ---
 <h2>📚 Currently Learning</h2>
 
@@ -74,6 +77,7 @@
 - ⚡ Exploring the applications of AI in Electrical Engineering.
 - 💻 Improving my problem-solving and programming skills.
 - 🌱 Learning to build practical projects and develop real-world skills.
+  
   ---
 <h2>🚀 My Projects</h2>
 
@@ -93,6 +97,7 @@
   <img src="https://github-readme-stats.vercel.app/api?username=shreenidhism25-art&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreenidhism25-art&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
+
 ---
 <h2 align="center">⚡ A Little About Me</h2>
 
@@ -101,6 +106,7 @@
   🔌 Fascinated by the connection between Electrical Engineering and AI.<br>
   🌱 Always curious, always learning, and always growing!
 </p>
+
 ---
 <h2 align="center">🤝 Connect With Me</h2>
 
