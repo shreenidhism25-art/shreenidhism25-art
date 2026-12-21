@@ -41,22 +41,31 @@
 ---
 ---
 
-\<h2>💻 Technical Skills & Tools\</h2>
+---
 
-\<h3>👩‍💻 Programming Languages\</h3> \<p>   \<img src="[https://skillicons.dev/icons?i=c,python](https://skillicons.dev/icons?i=c,python)" /> \</p>
+<h2 align="left">💻 Technical Skills & Tools</h2>
 
-\<h3>⚡ Engineering & Simulation\</h3> \<p>   \<img src="[https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge\&logo=mathworks\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Proteus-1C79B3?style=for-the-badge](https://img.shields.io/badge/Proteus-1C79B3?style=for-the-badge)"/> \</p>
+<h3>👩🏻‍💻 Programming Languages</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=c,python" />
+</p>
 
-\<h3>🌐 Web Technologies\</h3>
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css](https://skillicons.dev/icons?i=html,css)" />
-\</p>
+<h3>⚡ Engineering & Simulation Tools</h3>
+<p>
+  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" />
+  <img src="https://img.shields.io/badge/Proteus-1C79B3?style=for-the-badge&logoColor=white" />
+</p>
 
-\<h3>🛠️ Development Tools\</h3>
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
-&#x20; \<img src="[https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge\&logo=googlecolab\&logoColor=black)"/>
-\</p>
+<h3>🌐 Web Technologies</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css" />
+</p>
+
+<h3>🛠️ Development Tools</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" />
+</p>
 
 ---
 
