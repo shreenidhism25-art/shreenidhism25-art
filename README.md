@@ -84,3 +84,16 @@
 - ⚡ Exploring the applications of AI in Electrical Engineering.
 - 💻 Improving my problem-solving and programming skills.
 - 🌱 Learning to build practical projects and develop real-world skills.
+---
+
+<h2>🚀 My Projects</h2>
+
+<p align="center">
+  🌱 <i>Currently building my engineering and technology portfolio.</i>
+</p>
+
+<p align="center">
+  Exploring ideas, learning new technologies and turning concepts into practical projects.
+  <br><br>
+  <b>More exciting projects coming soon!</b> ✨
+</p>
