@@ -91,6 +91,7 @@
   <b>More exciting projects coming soon!</b> ✨
 </p>
 
+---
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
